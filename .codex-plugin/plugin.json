@@ -1,0 +1,40 @@
+{
+  "name": "prompt-git",
+  "version": "0.1.0",
+  "description": "A local-first Codex plugin for routing versioned prompt assets through lightweight skills and review-friendly update suggestions.",
+  "author": {
+    "name": "OpenAI Codex",
+    "email": "support@openai.com",
+    "url": "https://openai.com/"
+  },
+  "homepage": "https://github.com/d8dzmf5mfn/prompt-git",
+  "repository": "https://github.com/d8dzmf5mfn/prompt-git",
+  "license": "MIT",
+  "keywords": [
+    "prompts",
+    "skills",
+    "codex",
+    "local-first",
+    "workflow"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Prompt Git",
+    "shortDescription": "Route local prompt assets through reusable Codex skills",
+    "longDescription": "Prompt Git stores prompts as versioned Markdown assets, routes tasks by category, previews the chosen prompt before execution, and generates update diffs instead of rewriting assets automatically.",
+    "developerName": "OpenAI Codex",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "defaultPrompt": [
+      "Use Prompt Git to pick the best engineering prompt for this coding task.",
+      "Help me route this product planning request to the right prompt."
+    ],
+    "websiteURL": "https://github.com/d8dzmf5mfn/prompt-git",
+    "privacyPolicyURL": "https://github.com/d8dzmf5mfn/prompt-git",
+    "termsOfServiceURL": "https://github.com/d8dzmf5mfn/prompt-git",
+    "brandColor": "#2563EB"
+  }
+}
